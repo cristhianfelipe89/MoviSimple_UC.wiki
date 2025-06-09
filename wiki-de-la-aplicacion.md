@@ -58,7 +58,7 @@ MoviSimple/
 
 🎮 Demo en Vivo
 
-Puedes probar la aplicación en: [https://tu-usuario.vercel.app](https://tu-usuario.vercel.app)
+Puedes probar la aplicación en: https://movi-simple-uc.vercel.app/index.html
 
  🤝 Contribuir al Proyecto
 
